@@ -32,9 +32,12 @@ A desktop application for managing employee records, built with **Python**, **Tk
 
 <table>
   <tr>
-    <td><img src="screenshots/1.png" width="32%"></td>
-    <td><img src="screenshots/2.png" width="32%"></td>
-    <td><img src="screenshots/3.png" width="32%"></td>
+    <td><img src="screenshots/1.png" width="100%"></td>
+    <td><img src="screenshots/2.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/3.png" width="100%"></td>
+    <td><img src="screenshots/4.png" width="100%"></td>
   </tr>
 </table>
 
