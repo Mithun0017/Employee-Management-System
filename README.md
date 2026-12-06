@@ -135,16 +135,6 @@ Click a row in the table to load it into the form for editing.
 
 ---
 
-## 🗺️ Possible Improvements
-
-- Multiple user accounts with role-based access
-- Photo / document attachments per employee
-- Advanced filters (by department, status, or joining date range)
-- Import from CSV
-- Packaged executable via PyInstaller
-
----
-
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome. Feel free to open an issue or submit a pull request.
